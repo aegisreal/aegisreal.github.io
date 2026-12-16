@@ -1,3 +1,77 @@
+<!-- Skip link -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="header top">
+  <div class="bar">
+    <a href="https://cairn-africa.org/" class="brand">Alex Hakuzimana</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#work" class="nav-item">Work</a>
+      <a href="#publications" class="nav-item">Publications</a>
+      <a href="#about" class="nav-item">About</a>
+      <a href="#contact" class="nav-item">Work with me</a>
+    </nav>
+    <button class="menu-btn" aria-label="Main navigation" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="https://www.linkedin.com/in/alexhak75" target="_blank" rel="noopener" class="socials"><span>LinkedIn</span></a>
+    <a href="https://x.com/RealMeAlex" target="_blank" rel="noopener" class="socials"><span>X</span></a>
+    <a href="https://github.com/aegisreal" target="_blank" rel="noopener" class="socials"><span>GitHub</span></a>
+  </nav>
+</header>
+
+<style>
+/* Skip link */
+.skip-link{
+  position:absolute;
+  left:-999px;
+  top:auto;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0 0 0 0);
+  z-index:999;
+}
+.skip-link:focus{
+  position:static;
+  width:auto;
+  height:auto;
+  overflow:visible;
+  clip:auto;
+  background:#fff;
+  padding:.5rem;
+  border:3px solid var(--accent);
+  color:var(--ink);
+}
+
+/* Mobile menu */
+.menu-btn{
+  display:none;
+  flex-direction:column;
+  gap:.5rem;
+  padding:.5rem;
+  cursor:pointer;
+  z-index:100;
+}
+.menu-btn span{
+  width:25px;
+  height:3px;
+  background:var(--ink);
+  transition:.3s;
+}
+@media(max-width:768px){
+  .menu-btn{display:flex;}
+  .bar .nav-links{position:absolute;top:100%;left:0;width:100%;background:rgba(255,255,255,.98);flex-direction:column;padding:1rem;gap:1rem;transform:translateY(-100%);transition:transform .3s ease;}
+  .bar .nav-links.active{transform:translateY(0);}
+  .bar .nav-links a{width:100%;text-align:left;}
+}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+<script>
+  function toggleMenu() {
+    const navLinks = document.getElementById('navLinks');
+    navLinks.classList.toggle('active');
+  }
+</script>
+</style>
 <!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=description content='Publications &amp; research of Dr Alex Hakuzimana (MD MPH MBA PhD) — UCT PhD thesis on Rwanda health financing, Lancet/GBD and ISPOR publications, Google Scholar profile, and AI governance research.'><title>Publications & Research | Dr Alex Hakuzimana</title>
 <link rel=canonical href='https://cairn-africa.org/publications.html'><style>:root{--ink:#172033;--muted:#5a667d;--paper:#f8fafc;--card:#fff;--line:#dce3ee;--accent:#2855d9;--dark:#1c3d9c;--teal:#087d70}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{color:var(--accent)}header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);border-bottom:1px solid var(--line)}.bar{max-width:1040px;margin:auto;padding:.7rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}.brand{font-weight:800}.socials{display:flex;gap:.5rem;flex-wrap:wrap}.socials a{font-size:.88rem;font-weight:600;text-decoration:none;border:1px solid var(--line);background:#fff;padding:.35rem .7rem;border-radius:99px}main{max-width:940px;margin:auto;padding:2rem 1.2rem 3rem}h1{font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.1;margin:.3rem 0 .6rem}.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}.lede{font-size:1.1rem;color:var(--muted);max-width:780px}section{margin-top:2.2rem}h2{font-size:1.35rem;margin:0 0 .6rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}p{margin:.5rem 0}.card,.pub{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;margin:.8rem 0}.cta{display:inline-block;margin:.35rem .5rem .35rem 0;padding:.55rem 1rem;border-radius:99px;font-weight:700;text-decoration:none}.primary{background:var(--dark);color:#fff}.secondary{border:1px solid var(--line);background:var(--card);color:var(--ink)}.meta{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}.tag{font-size:.78rem;font-weight:700;background:#eef3ff;color:var(--dark);padding:.25rem .6rem;border-radius:99px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1rem 0}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}.stat b{display:block;font-size:1.6rem;color:var(--dark)}.stat span{color:var(--muted);font-size:.9rem}ul,ol{padding-left:1.35rem}li{margin:.4rem 0}.small{color:var(--muted);font-size:.92rem}.doi{font-size:.85rem;color:var(--muted)}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}footer .bar{justify-content:flex-start}@media(prefers-color-scheme:dark){:root{--ink:#e8edf7;--muted:#9aa7bd;--paper:#0f1626;--card:#162038;--line:#263656;--accent:#8fb0ff}header.top{background:rgba(15,22,38,.92)}.socials a,.secondary{background:#162038}.tag{background:#1d2f57;color:#bcd0ff}.stat b{color:#8fb0ff}}</style></head><body><header class=top><div class=bar><div class=brand>Dr Alex Hakuzimana <span style="color:var(--teal)">MD MPH MBA PhD</span></div><nav class=socials aria-label=Social><a href='/'>Selected Work</a><a href='/publications.html' aria-current=page>Publications</a><a href='/institutional-coordination.html'>AI Governance</a><a href='/cv/'>CV</a><a href='https://scholar.google.com/citations?user=6whRItsAAAAJ&amp;hl=en' target=_blank rel=noopener>Google Scholar</a><a href='https://www.linkedin.com/in/alexhak75' target=_blank rel=noopener>LinkedIn</a></nav></div></header><main><div class=eyebrow>Publications &amp; Research</div>
 <h1>Evidence that moves systems: health financing, UHC &amp; AI governance</h1>
@@ -7,7 +81,7 @@
 <div class=stats>
 <div class=stat><b>93.3%</b><span>Rwanda insurance coverage 2021/22 (CBHI 86.9%)</span></div>
 <div class=stat><b>CI &minus;0.010</b><span>Public-care inequality &asymp; zero — fair access despite fragmented pools</span></div>
-<div class=stat><b>50M+</b><span>People in systems reached across 7 countries</span></div>
+<div class=stat><b>50M+</b><span>People in systems reached across 7 countries</span></div> <!-- TODO: verify country count matches CV's "eight African countries" -->
 <div class=stat><b>3,000+</b><span>Health officials trained in evidence-informed policy</span></div>
 </div>
 <section><h2>Doctoral research — UCT PhD thesis (2025)</h2>
@@ -74,6 +148,6 @@
 <li>Rwanda Medical Association Annual Meeting, Kigali, Rwanda, January 2004 (oral presentation).</li>
 </ul></section>
 <section><h2>Research records 2004&ndash;2024 (full)</h2><table style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr><th style="text-align:left;border-bottom:1px solid var(--line);padding:.4rem .6rem">Period</th><th style="text-align:left;border-bottom:1px solid var(--line);padding:.4rem .6rem">Project</th><th style="text-align:left;border-bottom:1px solid var(--line);padding:.4rem .6rem">Role</th></tr></thead><tbody><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2016&ndash;2024</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PhD research project on fragmentation of health financing systems in Africa, University of Cape Town, South Africa.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PhD researcher</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2014&ndash;2016</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Multi-country study on universal health coverage systems in Sub-Saharan Africa, led by the Institute of Tropical Medicine, Antwerp, Belgium.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Researcher</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2013&ndash;2014</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Mapping of health care financing schemes in Rwanda — dissertation for the MPH, Institute of Tropical Medicine, Antwerp.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2012&ndash;2013</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Health care marketing in private practice: case of Hôpital la Croix du Sud, Kigali — dissertation for the MBA, Swiss Management Center University.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2008&ndash;2010</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">National survey on attitudes and practices on male circumcision in Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2009</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Rapid assessment on the community-based distribution of Depo-Provera in Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Co-PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2008&ndash;2010</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Documenting, refining and analysing integration of FP and HIV/AIDS service delivery in rural Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Project Manager</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2009&ndash;2010</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PEPFAR Special Initiative on Sexual and Gender-Based Violence Evaluation, multi-country study (led by Population Council).</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Project Manager</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2007&ndash;2008</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Case study of people living with HIV/AIDS and orphans and vulnerable children in Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI / Research Associate</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2007</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Large-scale evaluation of the oral OraQuick HIV rapid test for HIV diagnosis in Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2005&ndash;2006</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Prevalence of tuberculosis and HIV co-infection in a Rwandan community and the relevance of <em>Mycobacterium bovis</em> for human tuberculosis in Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2005</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Socio-cultural differences in self-construal and subjective well-being: a test of four cultural models (with University of Hong Kong).</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Co-PI</td></tr><tr><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem;white-space:nowrap">2004&ndash;2005</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">Assessment of quality of life as perceived by adults living with HIV in Kigali — dissertation for the MD, National University of Rwanda.</td><td style="border-bottom:1px solid var(--line);padding:.45rem .6rem">PI</td></tr></tbody></table><p class=small>Source: Academic CV (Nov 2025), &ldquo;Research records&rdquo; table. Roles as stated in the CV (PI = Principal Investigator).</p></section><section><h2>Contact &amp; collaboration</h2>
-<p>Research collaboration, advisory work, teaching or speaking on <strong>health financing/UHC, AI governance in health systems, or institutional coordination for AI</strong> — via <a href='https://www.linkedin.com/in/alexhak75' target=_blank rel=noopener>LinkedIn</a> or <a href='https://x.com/RealMeAlex' target=_blank rel=noopener>X @RealMeAlex</a>. See also my <a href='/'>Selected Work hub</a> and <a href='/cv/'>professional CV</a>.</p>
+<p>Research collaboration, advisory work, teaching or speaking on <strong>health financing/UHC, AI governance in health systems, or institutional coordination for AI</strong> — via <a href='https://www.linkedin.com/in/alexhak75' target=_blank rel=noopener>LinkedIn</a> or <a href='https://x.com/RealMeAlex' target=_blank rel=noopener>X @RealMeAlex</a>. See also my <a href='/'>Selected Work hub</a>. <a class='skip-link' href='#main'>Skip to main content</a></p>
 <p><a href='/'>&larr; Back to Selected Work</a></p></section>
 </main><footer><div class=bar><span>&copy; 2026 Dr Alex Hakuzimana</span><span>&middot;</span><a href='/'>Selected Work</a><span>&middot;</span><a href='/publications.html'>Publications</a><span>&middot;</span><a href='https://scholar.google.com/citations?user=6whRItsAAAAJ&amp;hl=en' target=_blank rel=noopener>Google Scholar</a><span>&middot;</span><a href='/academic-cv.pdf' download>Academic CV (PDF)</a><span>&middot;</span><a href='/cv/'>Professional CV</span></div></footer></body></html>

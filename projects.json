@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Institutional Coordination for AI Governance",
+    "slug": "institutional-coordination",
+    "topics": ["AI Governance"],
+    "type": "research",
+    "year": "2026",
+    "role": "CORDA Democracy Fellow",
+    "outcome": "Democratic Coordination Framework + research paper",
+    "outputs": ["Corda Democracy project page", "EA Forum post", "Research paper PDF"],
+    "related": ["CORDA Democracy Fellowship"]
+  },
+  {
+    "title": "AI Recruitment Governance Portfolio",
+    "slug": "ai-recruitment-governance-portfolio",
+    "topics": ["AI Governance", "Tooling"],
+    "type": "tool",
+    "year": "2026",
+    "role": "Designer & author",
+    "outcome": "Reusable governance template set for accountable AI hiring controls",
+    "outputs": ["GitHub repository", "portfolio site on GitHub Pages"],
+    "related": null
+  },
+  {
+    "title": "Africa Frontier AI Gap Analysis",
+    "slug": "africa-frontier-ai-gap-analysis",
+    "topics": ["AI Governance"],
+    "type": "research",
+    "year": "2026",
+    "role": "Team Lead, Frontier AI Safety Governance in Africa (Mangrove)",
+    "outcome": "Mapped institutions across compute visibility, model evaluation, licensing, incident reporting and misuse prevention",
+    "outputs": ["Interactive gap analysis site", "Research report (Oct 2026)"],
+    "related": null
+  },
+  {
+    "title": "Frontier Compute in Africa",
+    "slug": "frontier-compute-africa",
+    "topics": ["Infrastructure"],
+    "type": "research",
+    "year": "2026",
+    "role": "Co-author/research lead",
+    "outcome": "Knowledge hub on frontier compute capacity, visibility and governance gaps across African jurisdictions",
+    "outputs": ["Interactive guide", "Briefing report"],
+    "related": null
+  },
+  {
+    "title": "Vibecoding Pre-Ship Checklist",
+    "slug": "vibecoding-checklist",
+    "topics": ["Tooling"],
+    "type": "tool",
+    "year": "2026",
+    "role": "Designer & author",
+    "outcome": "Open-source checklist tool with live progress dashboard and one-click PDF export",
+    "outputs": ["Static GitHub Pages app", "50-point checklist"],
+    "related": null
+  },
+  {
+    "title": "Quorum",
+    "slug": "quorum",
+    "topics": ["Diplomacy"],
+    "type": "hackathon",
+    "year": "2026",
+    "role": "Entrant/designer",
+    "outcome": "Hackathon entry: threshold-signed compute licences concept for AI verification diplomacy",
+    "outputs": ["Mangrove middle-powers hackathon entry"],
+    "related": null
+  },
+  {
+    "title": "Rwanda Health Financing",
+    "slug": "rwanda-health-financing",
+    "topics": ["Health"],
+    "type": "research",
+    "year": "2016-2025",
+    "role": "PhD Researcher, Health Economics, University of Cape Town",
+    "outcome": "Benefit incidence analysis of Rwanda's national health financing system; contributed to policy reform and health-system strengthening",
+    "outputs": ["PhD thesis (2025)", "Lancet/GBD publications", "ISPOR publications", "3,000+ officials trained", "50M+ people reached across 8 countries"],
+    "related": ["PhD UCT thesis", "Google Scholar", "Academic CV"]
+  }
+]
