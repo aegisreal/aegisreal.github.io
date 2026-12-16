@@ -1,150 +1,64 @@
-# Vibecoding Pre-Ship Checklist
+# Alex Hakuzimana — Portfolio
 
-> **Your app isn't production-ready just because it works on localhost.  
-> AI can write your code. You're still responsible for what you ship.**
+**Live site: [cairn-africa.org](https://cairn-africa.org/)** (also served at [aegisreal.github.io](https://aegisreal.github.io/))
 
-A practical, interactive **50-point release-readiness checklist** for reviewing an application before it goes live. Built for the vibecoding community — developers who ship fast with AI assistance and still want to sleep at night.
+This repository is the source for my public portfolio — a GitHub Pages site published from the
+`Basic-Python` branch.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Static](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JS-informational)
-![No build](https://img.shields.io/badge/build-none%20required-success)
+## About
 
-## Why this exists
+AI safety & governance researcher and institution-builder. Two decades of designing
+accountability, verification and financing systems in African health (PhD Health Economics,
+University of Cape Town; $165M+ programmes supported), now focused on frontier AI governance:
+democratic coordination, compute verification, and a pan-African frontier AI safety think tank.
 
-AI coding tools make it trivial to generate working features. They do **not** automatically give you:
+## Portfolio hub
 
-- Secure authentication and authorization
-- Proper secret handling
-- Accessible, responsive UI
-- Monitoring, backups, and rollback plans
-- Legal basics (privacy policy, account deletion)
+| Project | Live page |
+|---|---|
+| Institutional Coordination for AI Governance | [cairn-africa.org/institutional-coordination.html](https://cairn-africa.org/institutional-coordination.html) |
+| AI Recruitment Governance Portfolio | [cairn-africa.org/ai-recruitment-governance-portfolio/](https://cairn-africa.org/ai-recruitment-governance-portfolio/) |
+| Africa Frontier AI Gap Analysis | [aegisreal.github.io/Africa_frontierAI_gapanalysis/](https://aegisreal.github.io/Africa_frontierAI_gapanalysis/) |
+| Frontier Compute in Africa | [aegisreal.github.io/Compute_Africa/](https://aegisreal.github.io/Compute_Africa/Frontier%20Compute%20in%20Africa.html) |
+| Vibecoding Pre-Ship Checklist | [aegisreal.github.io/vibecoding/](https://aegisreal.github.io/vibecoding/) |
+| Rwanda Health Financing — PhD UCT | [aegisreal.github.io/healthfinancing/PHD_UCT.html](https://aegisreal.github.io/healthfinancing/PHD_UCT.html) |
+| Publications & Research | [cairn-africa.org/publications.html](https://cairn-africa.org/publications.html) |
+| CV / Resume | [cairn-africa.org/cv/](https://cairn-africa.org/cv/) · [PDF](https://cairn-africa.org/cv/Alex_Hakuzimana_CV.pdf) |
 
-This checklist turns those “I should really check…” moments into a concrete, shareable process.
+## Profile links
 
-## Features
+- **LinkedIn** — [linkedin.com/in/alexhak75](https://www.linkedin.com/in/alexhak75)
+- **X** — [x.com/RealMeAlex](https://x.com/RealMeAlex)
+- **GitHub** — [github.com/aegisreal](https://github.com/aegisreal)
+- **Google Scholar** — [citations](https://scholar.google.com/citations?user=6whRItsAAAAJ&hl=en)
 
-- **50 review items** organized into 7 categories
-- Interactive status for every item: **Pass** · **Needs Fix** · **N/A**
-- Live **progress dashboard** with overall % and per-category bars
-- Automatic list of **outstanding issues**
-- Suggested **release decision** based on current answers
-- Project metadata: name, version, reviewer, date
-- **Export to PDF** (full checklist + summary + notes)
-- **Progress saved locally** in the browser (localStorage)
-- Fully **responsive** (desktop & mobile)
-- Zero build step — pure static files, easy to host or fork
-
-## Categories
-
-| # | Category | Items |
-|---|----------|-------|
-| 1 | Identity, Access & Application Security | 18 |
-| 2 | Payments & Integrations | 2 |
-| 3 | User Experience, Accessibility & Compatibility | 6 |
-| 4 | Performance & Discoverability | 7 |
-| 5 | Testing & Quality Assurance | 5 |
-| 6 | Operations, Monitoring & Resilience | 9 |
-| 7 | Privacy, Legal & User Rights | 3 |
-
-## Quick start
-
-### Option A — Use it right now
-
-Open the live demo (GitHub Pages) or simply open `index.html` in any modern browser.
-
-### Option B — Run locally
-
-```bash
-git clone https://github.com/YOUR_USERNAME/vibecoding-pre-ship-checklist.git
-cd vibecoding-pre-ship-checklist
-# Any static server works. Examples:
-npx serve .
-# or
-python -m http.server 8080
-```
-
-Then visit `http://localhost:8080`.
-
-### Option C — Use as a template
-
-Click **Use this template** on GitHub and customize the checklist items in `app.js` for your team’s standards.
-
-## How to use
-
-1. Fill in **Project / App**, **Version**, **Reviewer**, and **Date**.
-2. Work through each category. Click **Pass**, **Fix**, or **N/A** for every item.
-3. Watch the dashboard update live. Outstanding issues appear automatically.
-4. Choose a release decision and add notes / sign-off.
-5. Click **Export PDF** to share the completed review with your team.
-6. Progress is saved automatically in your browser. Use **Reset** only when you want a clean slate.
-
-## Tech stack
-
-- Vanilla HTML, CSS, JavaScript (no framework, no build)
-- [jsPDF](https://github.com/parallax/jsPDF) + autoTable (loaded from CDN) for PDF export
-- localStorage for persistence
-- Inter + JetBrains Mono fonts (Google Fonts)
-
-## Project structure
+## Site structure
 
 ```
-vibecoding-pre-ship-checklist/
-├── index.html          # App shell
-├── styles.css          # Dark theme, responsive layout
-├── app.js              # Checklist data + all interactivity
-├── README.md
-├── LICENSE
-├── CONTRIBUTING.md
-├── package.json        # Optional scripts & metadata
-└── .github/
-    └── workflows/
-        └── deploy.yml  # GitHub Pages deployment
+index.html                                  Portfolio hub (homepage)
+cv/                                         CV / Resume page
+publications.html                           Publications & research
+institutional-coordination.html             CORDA / EA Forum subpage
+ai-recruitment-governance-portfolio/         Applied AI governance portfolio
+academic-cv.pdf                             Academic CV (PDF)
 ```
 
-## Customizing the checklist
+Downloads — `corda-final-report.docx`, `corda-project19-slides.pdf`,
+`institutional-coordination-research-paper.pdf`.
 
-All items live in the `CATEGORIES` array at the top of `app.js`. Add, remove, or rename items freely. Status logic, progress calculation, and PDF export adapt automatically.
+## Custom domain
 
-## Deployment
+`cairn-africa.org` is configured as the GitHub Pages custom domain via the root `CNAME` file,
+with apex `A` records pointing to the GitHub Pages IPs and `www` as a `CNAME` to
+`aegisreal.github.io`. HTTPS is enforced.
 
-### GitHub Pages (recommended)
+## Learning journey
 
-1. Push this repo to GitHub.
-2. Go to **Settings → Pages**.
-3. Source: **GitHub Actions**.
-4. The included workflow (`.github/workflows/deploy.yml`) will publish on every push to `main`.
+This repository also keeps my Python, Data Science & AI learning journal — notebooks covering
+Python basics, data structures, NumPy, Pandas practice and data visualisation.
 
-You can also enable the classic “Deploy from a branch” method and point it at the root of `main`.
+## Contact
 
-### Other static hosts
+Reach me via [LinkedIn](https://www.linkedin.com/in/alexhak75) or
+[X @RealMeAlex](https://x.com/RealMeAlex).
 
-Works on Netlify, Vercel, Cloudflare Pages, Surge, or any static file host. No environment variables or build command required.
-
-## Testing
-
-This is a pure client-side app. Basic verification:
-
-```bash
-# Serve the site
-npx serve .
-
-# Manual checks
-# - Toggle statuses → progress updates
-# - Refresh page → state is restored
-# - Export PDF → file downloads with correct content
-# - Resize to mobile width → layout remains usable
-```
-
-For automated UI tests you can add Playwright or Cypress later; the current surface is intentionally small.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). Ideas, extra checklist items for specific stacks (e.g. Next.js, mobile, ML), and translations are welcome.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
-
----
-
-Made for people who vibe-code and still care about what reaches production.
