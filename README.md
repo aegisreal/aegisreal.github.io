@@ -1,54 +1,150 @@
-My Python, Data Science & AI Learning Journey
+# Vibecoding Pre-Ship Checklist
 
-Welcome to my repository! 🌟
+> **Your app isn't production-ready just because it works on localhost.  
+> AI can write your code. You're still responsible for what you ship.**
 
-I'm currently diving into the exciting world of Python programming, Data Science and Artificial Intelligence, and this repo is where I’m documenting every step of my learning process—from the basics of Python to exploring data, building models, and experimenting with real-world datasets.
+A practical, interactive **50-point release-readiness checklist** for reviewing an application before it goes live. Built for the vibecoding community — developers who ship fast with AI assistance and still want to sleep at night.
 
-🌱 Why This Repository?
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Static](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JS-informational)
+![No build](https://img.shields.io/badge/build-none%20required-success)
 
-This is not just a collection of scripts—it's a living, evolving learning journal. Here you’ll find:
+## Why this exists
 
-✨ Beginner-friendly Python scripts
+AI coding tools make it trivial to generate working features. They do **not** automatically give you:
 
-📊 Data science mini-projects
+- Secure authentication and authorization
+- Proper secret handling
+- Accessible, responsive UI
+- Monitoring, backups, and rollback plans
+- Legal basics (privacy policy, account deletion)
 
-🧪 Hands-on practice with libraries like NumPy, Pandas, Matplotlib, and more
+This checklist turns those “I should really check…” moments into a concrete, shareable process.
 
-💡 Notes, explanations, and resources I've found helpful
+## Features
 
-Whether you're just starting out or have experience in the field, I hope this space can:
+- **50 review items** organized into 7 categories
+- Interactive status for every item: **Pass** · **Needs Fix** · **N/A**
+- Live **progress dashboard** with overall % and per-category bars
+- Automatic list of **outstanding issues**
+- Suggested **release decision** based on current answers
+- Project metadata: name, version, reviewer, date
+- **Export to PDF** (full checklist + summary + notes)
+- **Progress saved locally** in the browser (localStorage)
+- Fully **responsive** (desktop & mobile)
+- Zero build step — pure static files, easy to host or fork
 
-🎓 Help beginners learn by example
+## Categories
 
-🤝 Encourage open learning and collaboration
+| # | Category | Items |
+|---|----------|-------|
+| 1 | Identity, Access & Application Security | 18 |
+| 2 | Payments & Integrations | 2 |
+| 3 | User Experience, Accessibility & Compatibility | 6 |
+| 4 | Performance & Discoverability | 7 |
+| 5 | Testing & Quality Assurance | 5 |
+| 6 | Operations, Monitoring & Resilience | 9 |
+| 7 | Privacy, Legal & User Rights | 3 |
 
-💬 Be a place for feedback, support, and motivation
+## Quick start
 
-🤝 How You Can Help
+### Option A — Use it right now
 
-⭐ Star the repo if you find it helpful—it really motivates me!
+Open the live demo (GitHub Pages) or simply open `index.html` in any modern browser.
 
-📝 Open issues or discussions with tips, suggestions, or learning advice
+### Option B — Run locally
 
-🧠 Contribute by fixing bugs, improving code, or adding your own mini-projects
+```bash
+git clone https://github.com/YOUR_USERNAME/vibecoding-pre-ship-checklist.git
+cd vibecoding-pre-ship-checklist
+# Any static server works. Examples:
+npx serve .
+# or
+python -m http.server 8080
+```
 
-📣 Share this with others who might find it helpful!
+Then visit `http://localhost:8080`.
 
-📌 Topics Covered So Far
+### Option C — Use as a template
 
-✅ Python Basics (variables, loops, functions)
+Click **Use this template** on GitHub and customize the checklist items in `app.js` for your team’s standards.
 
-✅ Data structures (lists, dictionaries, tuples, sets)
+## How to use
 
-🔄 More coming soon: Numpy & Pandas basics, data visualization, machine learning, and beyond!
+1. Fill in **Project / App**, **Version**, **Reviewer**, and **Date**.
+2. Work through each category. Click **Pass**, **Fix**, or **N/A** for every item.
+3. Watch the dashboard update live. Outstanding issues appear automatically.
+4. Choose a release decision and add notes / sign-off.
+5. Click **Export PDF** to share the completed review with your team.
+6. Progress is saved automatically in your browser. Use **Reset** only when you want a clean slate.
 
-📅 Ongoing Updates
+## Tech stack
 
-I'm constantly adding new files as I learn more. Stay tuned, and feel free to follow along with me!
+- Vanilla HTML, CSS, JavaScript (no framework, no build)
+- [jsPDF](https://github.com/parallax/jsPDF) + autoTable (loaded from CDN) for PDF export
+- localStorage for persistence
+- Inter + JetBrains Mono fonts (Google Fonts)
 
+## Project structure
 
-Let’s grow together 🌱
+```
+vibecoding-pre-ship-checklist/
+├── index.html          # App shell
+├── styles.css          # Dark theme, responsive layout
+├── app.js              # Checklist data + all interactivity
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── package.json        # Optional scripts & metadata
+└── .github/
+    └── workflows/
+        └── deploy.yml  # GitHub Pages deployment
+```
 
-If you're on a learning journey too—drop a comment or connect. I'd love to learn with you! 💬
+## Customizing the checklist
 
-“The best way to learn is to teach and to share.” — So here I am, sharing what I learn every day!
+All items live in the `CATEGORIES` array at the top of `app.js`. Add, remove, or rename items freely. Status logic, progress calculation, and PDF export adapt automatically.
+
+## Deployment
+
+### GitHub Pages (recommended)
+
+1. Push this repo to GitHub.
+2. Go to **Settings → Pages**.
+3. Source: **GitHub Actions**.
+4. The included workflow (`.github/workflows/deploy.yml`) will publish on every push to `main`.
+
+You can also enable the classic “Deploy from a branch” method and point it at the root of `main`.
+
+### Other static hosts
+
+Works on Netlify, Vercel, Cloudflare Pages, Surge, or any static file host. No environment variables or build command required.
+
+## Testing
+
+This is a pure client-side app. Basic verification:
+
+```bash
+# Serve the site
+npx serve .
+
+# Manual checks
+# - Toggle statuses → progress updates
+# - Refresh page → state is restored
+# - Export PDF → file downloads with correct content
+# - Resize to mobile width → layout remains usable
+```
+
+For automated UI tests you can add Playwright or Cypress later; the current surface is intentionally small.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Ideas, extra checklist items for specific stacks (e.g. Next.js, mobile, ML), and translations are welcome.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+---
+
+Made for people who vibe-code and still care about what reaches production.

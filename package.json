@@ -1,0 +1,31 @@
+{
+  "name": "vibecoding-pre-ship-checklist",
+  "version": "1.0.0",
+  "description": "Interactive 50-point release-readiness checklist for vibecoding projects. Your app isn't production-ready just because it works on localhost.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve .",
+    "test": "echo \"Open index.html and verify status toggles, persistence, and PDF export. No automated tests yet.\""
+  },
+  "keywords": [
+    "checklist",
+    "release",
+    "production",
+    "security",
+    "vibecoding",
+    "pre-ship",
+    "qa",
+    "devops"
+  ],
+  "author": "Vibecoding community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/vibecoding-pre-ship-checklist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/vibecoding-pre-ship-checklist/issues"
+  },
+  "homepage": "https://YOUR_USERNAME.github.io/vibecoding-pre-ship-checklist/"
+}
