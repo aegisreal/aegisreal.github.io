@@ -62,3 +62,6 @@ Python basics, data structures, NumPy, Pandas practice and data visualisation.
 Reach me via [LinkedIn](https://www.linkedin.com/in/alexhak75) or
 [X @RealMeAlex](https://x.com/RealMeAlex).
 
+
+## Deployment
+Site: https://cairn-africa.org/ (GitHub Pages, branch: main). Removed duplicate headers from homepage and subpages (2026-12-25).
